@@ -1,5 +1,3 @@
-# Welcome to the iStorageLocker wiki!
-
 ## TCP Package Format：
 
     Delimiter: 0xAA 0x44
